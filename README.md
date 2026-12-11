@@ -6,7 +6,7 @@ Site institucional da **Igreja Batista Independente de Guarulhos**, desenvolvido
 
 ## Deploy
 
-Acesse a aplicação: https://oarthursacra.netlify.app/
+Acesse a aplicação: https://ibig.netlify.app/
 
 ## Visão geral
 
